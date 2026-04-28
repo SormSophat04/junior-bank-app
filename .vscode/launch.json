@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Dev",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/dev_main.dart",
+      "args": ["--flavor", "dev", "--target", "lib/dev_main.dart"]
+    },
+    {
+      "name": "Flutter Prod",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/prod_main.dart",
+      "args": ["--flavor", "prod", "--target", "lib/prod_main.dart"]
+    }
+  ]
+}
