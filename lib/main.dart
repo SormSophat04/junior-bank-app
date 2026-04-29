@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
+import 'package:kid_bank_app/core/constants/app_color.dart';
+import 'package:kid_bank_app/routes/app_route.dart';
+import 'package:kid_bank_app/routes/app_screen.dart';
 
 Future<void> mainFlavor() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -10,15 +15,13 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
-      home: const Scaffold(
-        body: Center(
-          child: Text('Hello World'),
-        ),
+    return ScreenUtilInit(
+      designSize: ScreenUtil.defaultSize,
+      child: GetMaterialApp(
+        debugShowCheckedModeBanner: false,
+        theme: AppColor.boyMode,
+        initialRoute: AppRoute.initial,
+        getPages: AppScreen.pages,
       ),
     );
   }
